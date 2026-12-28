@@ -19,6 +19,7 @@
 - Python 3(Macに標準で入っているものでOK)
 - [mitmproxy](https://mitmproxy.org/)(`brew install mitmproxy` などで導入)
 - 古いiPhoneと同じWi-Fiネットワーク(Macとルーターを挟んで同じLAN内にいること)
+- 古いTwitterクライアントアプリ本体(例: Twitter 4.1.3 などのIPAファイル)。著作権保護のため本リポジトリでは配布していません。各自でご用意ください
 
 ## セットアップ
 
@@ -124,4 +125,4 @@ Claude、Google AI、そして作者(Yuara_S)の共同制作です。
 
 ## ライセンス
 
-お好きなライセンスをどうぞ(MIT推奨)。
+MIT License
